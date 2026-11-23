@@ -14,7 +14,7 @@ export DEPLOY_QT=1
 export DEPLOY_VULKAN=1
 export DEPLOY_PIPEWIRE=1
 export DEPLOY_PYTHON=1 #Because Why not.
-
+export I_WANT_FAT_APPIMAGE=1
 # Deploy dependencies
 quick-sharun /bin/FEX* /usr/bin/FEX* /bin/bash /usr/bin/real_curl ./curl /usr/bin/ping /usr/bin/dig /usr/bin/unsquashfs /usr/bin/squashfuse /usr/bin/*erofs* /bin/*erofs* /usr/lib/libFEXCore.so /usr/share/fex-emu/* /usr/lib/*FEX* #/usr/share/binfmts/FEX* /var/lib/binfmts/FEX*
 
